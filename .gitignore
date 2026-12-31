@@ -1,0 +1,7 @@
+node_modules/
+dist/
+# copia compilada para abrir con doble clic
+/index.html
+_archivo/
+tests/e2e/capturas/
+tests/e2e/.tmp/

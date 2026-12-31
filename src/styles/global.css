@@ -1,0 +1,69 @@
+/* Valores compartidos y reglas base. El resto de estilos vive en cada componente. */
+:root {
+  --tinta: #14110c;
+  --amarillo: #f8c016;
+  --crema: #f4e9c9;
+  --rojo: #cf3520;
+  --titular: Anton, Impact, sans-serif;
+  --letra: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  --grano: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5  0 0 0 0 .4  0 0 0 0 .25  0 0 0 .5 -.12'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23g)'/%3E%3C/svg%3E");
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--letra);
+  color: var(--crema);
+  background: #0b0a08;
+  overflow-x: hidden;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  border: 0;
+}
+
+svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+:focus-visible {
+  outline: 4px solid var(--amarillo);
+  outline-offset: 4px;
+}
+
+.boton {
+  background: var(--amarillo);
+  color: var(--tinta);
+  font: 24px var(--titular);
+  padding: 10px 26px;
+  clip-path: polygon(6% 0, 100% 0, 94% 100%, 0 100%);
+}
+
+.boton:hover {
+  background: #fff0ad;
+}
+
+.confeti {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
